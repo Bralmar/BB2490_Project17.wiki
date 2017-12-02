@@ -19,3 +19,6 @@ A rough plan for our project has been presented to us:
 
 * Rebecka's Lab Notebook (N/A)
 
+### Link to repository
+
+* [Project Repo](https://gits-15.sys.kth.se/nikostr/BB2491-project)
