@@ -12,3 +12,10 @@ A rough plan for our project has been presented to us:
   - extract the loadings 1st principal component, i.e. the eigen-probe of this structure
   - Make a t-test comparing the eigen-probes values of the different patients
 
+### Links to Lab Notebooks:
+* [Nikos' Lab Notebook](https://gits-15.sys.kth.se/nikostr/BB2491-project/wiki)
+
+* [Martin's Lab Notebook](https://dailydatadiarrheadietdiary.wordpress.com/)
+
+* Rebecka's Lab Notebook (N/A)
+
