@@ -9,6 +9,7 @@
 
 **December**
 * [1-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/1-12-2017)
+* [2-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/2-12-2017)
 
 **January**
 * [Posts](https://github.com/Bralmar/BB2490_Project17/wiki/January)
