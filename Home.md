@@ -1,5 +1,5 @@
 # Welcome to the BB2490_Project17 wiki!
-Welcome to my project diary. Here I will post daily (hopefully) post regarding our project. My group members include Rebecka, Nikos, and Martin. We will be working on data from a 2016 paper by P. Arner et. al.[P. Arner et a.l](https://www.ncbi.nlm.nih.gov/pubmed/27535281)
+Welcome to my project diary. Here I will post daily (hopefully) post regarding our project. My group members include Rebecka, Nikos, and Martin. We will be working on data from a 2016 paper by [P. Arner et al.](https://www.ncbi.nlm.nih.gov/pubmed/27535281)
 
 ###  Project Description - DNA Methylation data
 Our task is to analys DNA methylation data from insulin resistant or insulin sensitive patients, and try to find a any significant methylation pattern. . Find any significant different methylation patterns in obese women's subcutaneous adipose tissue, for patients with or without insulin resistance.
