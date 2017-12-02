@@ -13,6 +13,3 @@
 
 **January**
 * [Posts](https://github.com/Bralmar/BB2490_Project17/wiki/January)
-
-**Miscellaneous**
-* [Stuff](https://github.com/Bralmar/BB2490_Project17/wiki/Miscellaneous)
