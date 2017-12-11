@@ -17,7 +17,7 @@ A rough plan for our project has been presented to us:
 
 * [Martin's Lab Notebook](https://dailydatadiarrheadietdiary.wordpress.com/)
 
-* Rebecka's Lab Notebook (N/A)
+* [Rebecka's Lab Notebook](https://rebeckasdiary.wordpress.com/)
 
 ### Link to repository:
 
