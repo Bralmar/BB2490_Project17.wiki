@@ -16,6 +16,7 @@
 * [6-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/6-12-2017)
 * [8-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/8-12-2017)
 * [11-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/11-12-2017)
+* [12-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/12-12-2017)
 
 **January**
 * [Posts](https://github.com/Bralmar/BB2490_Project17/wiki/January)
