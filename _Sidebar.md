@@ -1,8 +1,8 @@
-**Overview**
+### **Overview**
 
 * [Home](https://github.com/Bralmar/BB2490_Project17/wiki) 
 
-**November**
+### **November**
 
 Week 47
 
@@ -13,7 +13,7 @@ Week 48
 * [29-11-2017](https://github.com/Bralmar/BB2490_Project17/wiki/29-11-2017)
 * [30-11-2017](https://github.com/Bralmar/BB2490_Project17/wiki/30-11-2017)
 
-**December**
+### **December**
 
 Week 48
 
@@ -36,5 +36,5 @@ Week 50
 
 Week 51
 
-**January**
+### **January**
 * [Posts](https://github.com/Bralmar/BB2490_Project17/wiki/January)
