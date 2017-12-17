@@ -34,6 +34,7 @@ Week 50
 * [12-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/12-12-2017)
 * [13-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/13-12-2017)
 * [15-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/15-12-2017)
+* [17-12-2017](https://github.com/Bralmar/BB2490_Project17/wiki/17-12-2017)
 
 Week 51
 
