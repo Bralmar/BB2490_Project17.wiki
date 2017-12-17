@@ -39,4 +39,7 @@ Week 50
 Week 51
 
 ### **January**
+
+Week 3
+
 * [15-1-2018](https://github.com/Bralmar/BB2490_Project17/wiki/15-1-2018)
